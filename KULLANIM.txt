@@ -1,0 +1,38 @@
+BİTKİ KOMBİNASYON ASİSTANI — Sürüm 1.0
+
+KURULUM (Windows veya Mac)
+1. ZIP dosyasına sağ tıklayıp "Tümünü ayıkla" seçeneğini kullan.
+2. Çıkan klasörde index.html dosyasına çift tıkla.
+3. Chrome, Edge veya Firefox'ta uygulama açılır. İnternet, kurulum,
+   hesap, API anahtarı veya ücretli yazılım gerekmez.
+4. Kriterleri seç, "Kombinasyon oluştur" düğmesine bas.
+5. Bitki listesini CSV olarak indirerek Excel'de açabilir, Yazdır / PDF
+   düğmesinden PDF olarak kaydedebilirsin.
+
+DOSYALAR
+index.html : Ekrandaki başlıklar, filtreler ve tablolar (HTML).
+style.css  : Görünüm, renkler, boşluklar ve mobil düzen (CSS).
+plants.js  : 50 bitkilik veri tabanı.
+app.js     : Filtreleme, renk eşleştirme ve adet hesaplama (JavaScript).
+
+KODU DÜZENLEME
+Ücretsiz Visual Studio Code veya Not Defteri ile dosyaları açabilirsin.
+Örneğin plants.js dosyasında her bitki tek satırdır. Alanların açıklaması
+dosyanın üst kısmındadır. Değerleri | işaretiyle ayır ve sözdizimini koru.
+Değişikliği kaydet, tarayıcı sayfasını yenile.
+
+MANTIK
+İklim, güneş, su ve tarz kısıtları uygulanır. Renk paletine ek olarak
+yeşil, gümüş ve kahverengi nötr dokulara izin verilir. Farklı formlar
+ve seçilen renkler mümkün olduğunca temsil edilir. Yaklaşık dikim alanı
+aralık x aralık olarak hesaplanır. Ayrılan alana sığan tam bitki sayısı
+aşağı yuvarlanır. "Yeni alternatif", aynı kriterler için farklı türleri
+denemeye yarar; seçenekler yetersizse aynı sonuç tekrarlanabilir.
+
+SINIRLAR
+Bu bir başlangıç prototipidir; bitki verileri ve iklim uygunlukları
+genelleştirilmiş ön tahminlerdir, tek tek bilimsel olarak doğrulanmış
+bir veri tabanı değildir. Kültivar, don, pH, drenaj, tuzluluk, bakım ve
+istilacılık gibi koşullar ayrıca kontrol edilmelidir. Öneri yaklaşık
+metraj içindir; kesin bitkilendirme planı veya uygulama projesi değildir.
+Tür bilgilerini kontrol etmek için: https://plants.ces.ncsu.edu/

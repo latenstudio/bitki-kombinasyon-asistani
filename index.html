@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Peyzaj mimarlığı için bitki kombinasyonu ve adet hesaplama aracı.">
+<title>Bitki Kombinasyon Asistanı</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="brandmark" aria-hidden="true">✳</span><div><strong>Bitki Kombinasyon Asistanı</strong><small>Peyzaj tasarım aracı</small></div></div><nav aria-label="Sayfalar"><button id="tab-design" class="nav active">Kombinasyon</button><button id="tab-library" class="nav">Bitki kütüphanesi <span>50</span></button><a href="KULLANIM.txt" download>Yardım</a></nav></header>
+<main>
+<section id="design">
+<div class="intro"><div><p class="eyebrow">BİTKİSEL TASARIM</p><h1>Uyumlu bitkiler,<br>sağlıklı kompozisyonlar.</h1><p>Alan koşullarını tanımla, bitki paletini oluştur ve dikim adetlerini hesapla.</p></div><div class="intro-note"><span class="dot"></span> 50 tür · Çevrimdışı çalışır</div></div>
+<div class="workspace"><aside class="panel"><div class="panel-heading"><h2>Proje kriterleri</h2><button type="button" id="reset" class="text-button">Sıfırla</button></div>
+<form id="criteria">
+<label for="climate">İklim bölgesi</label><select id="climate"><option value="M">Marmara / Geçiş</option><option value="A">Akdeniz / Ege kıyısı</option><option value="K">Karasal</option><option value="B">Karadeniz</option></select>
+<label for="light">Güneşlenme</label><select id="light"><option value="G">Tam güneş</option><option value="Y">Yarı gölge</option><option value="S">Gölge</option></select>
+<label for="water">Su ihtiyacı</label><select id="water"><option>az</option><option>orta</option><option>yüksek</option></select>
+<label for="style">Tasarım tarzı</label><select id="style"><option value="m">Modern</option><option value="d">Doğal</option><option value="a">Akdeniz</option><option value="k">Kırsal</option><option value="s">Minimalist</option><option value="*">Tümü</option></select>
+<fieldset><legend>Renk paleti</legend><div id="palettes" class="palettes"></div></fieldset>
+<label for="area">Net bitkilendirme alanı (m²)</label><input id="area" type="number" min="0.1" max="100000" step="any" value="20" required>
+<button type="submit" class="primary">Kombinasyon oluştur</button></form>
+<p class="fine">İklim sınıfları genelleştirilmiştir. Toprak, drenaj, don ve mikroiklimi uygulama öncesi kontrol et.</p></aside>
+<div class="results"><div class="panel result-panel"><div class="panel-heading"><div><h2>Önerilen kombinasyon</h2><p id="criteria-label" class="muted"></p></div><button class="secondary" id="alternate">Yeni alternatif</button></div><div id="status" role="status"></div><div id="stats" class="stats"></div><div id="composition"></div><div id="results"></div><div id="actions" class="actions"><button class="secondary" id="csv">Bitki listesini indir (.csv)</button><button class="secondary" id="print">Yazdır / PDF</button></div></div>
+<div class="panel methodology"><h3>Hesaplama yöntemi</h3><p>Uyumlu türler arasından farklı bitki formları seçilir. Her türe net alanın bir bölümü ayrılır; yaklaşık adet = ayrılan alan ÷ dikim aralığı² (aşağı yuvarlanır). Tam doluluk garanti edilmez.</p><p>Öneriler kavramsal tasarım içindir; dikim aralıkları ve tür bilgileri ön tahmindir.</p></div></div></div></section>
+<section id="library" hidden><div class="intro"><div><p class="eyebrow">BİTKİ ARŞİVİ</p><h1>Bitki kütüphanesi</h1><p>50 türün yetişme koşullarını, tasarım özelliklerini ve yaklaşık dikim aralıklarını keşfet.</p></div></div><div class="panel"><div class="searchbar"><input type="search" id="search" placeholder="Türkçe veya Latince bitki adı ara…" aria-label="Bitki ara"><select id="typefilter" aria-label="Bitki formu"><option value="">Tüm formlar</option><option>Çalı</option><option>Çok yıllık</option><option>Süs otu</option><option>Yer örtücü</option></select></div><p id="library-count" class="muted"></p><div class="table-scroll"><table><thead><tr><th>Bitki</th><th>Form</th><th>İklim</th><th>Işık</th><th>Su</th><th>Renk</th><th>Aralık</th><th>Boy</th></tr></thead><tbody id="library-list"></tbody></table></div><p class="fine">Örnek veri tabanı; tür ve kültivar değerleri değişebilir. Yayılıcı türler için yerel istilacılık durumunu kontrol et.</p></div></section>
+</main><footer>Bitki Kombinasyon Asistanı · Kavramsal peyzaj tasarımı için geliştirilmiştir. <a href="https://plants.ces.ncsu.edu/" target="_blank" rel="noopener">Bitki bilgisi kontrol kaynağı: NC State Extension</a></footer>
+<script src="plants.js"></script><script src="app.js"></script>
+</body></html>
